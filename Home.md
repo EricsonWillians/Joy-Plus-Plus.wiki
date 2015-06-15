@@ -1,0 +1,3 @@
+Welcome to the Joy-Plus-Plus wiki!
+
+Coming soon...
